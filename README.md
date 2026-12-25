@@ -1,4 +1,4 @@
-I often wonder what we'll *choose* to master when we can delegate almost anything.
+Nondum.
 
 Founder/COO at GrayPass (YC F26).
 
